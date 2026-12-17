@@ -34,7 +34,9 @@
     {% assign next_more = next | plus: 1 %}
     {% assign show = false %}
 
-    {% if paginator.page == 1 %}
+    {% if paginator.total_pages <= 7 %}
+      {% assign show = true %}
+    {% elsif paginator.page == 1 %}
       {% if i <= 3 or i == paginator.total_pages %}
         {% assign show = true %}
       {% endif %}
