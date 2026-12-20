@@ -17,10 +17,9 @@
 #  icon: 'fas fa-envelope'
 #  noblank: true            # open link in current tab
 -
-#  type: linkedin
-#  icon: 'fab fa-linkedin'
-#  noblank: true
-#  url: 'https://www.linkedin.com/in/radivan-hanief-b57740181'
+  type: linkedin
+  icon: 'fab fa-linkedin'
+  url: 'https://www.linkedin.com/in/radivan-hanief-b57740181/'
 -
 #  type: hackthebox
 #  icon: 'fas fa-cube'
