@@ -13,8 +13,6 @@ excerpt: "Pengalaman dan strategi aku lulus Certified Red Team Analyst (CRTA) da
 
 ## **<span style='color:#ff5555'>Ringkasan</span>***
 
-Pada **20 Desember 2026 pukul 20.00 WIB**, aku dinyatakan lulus **Certified Red Team Analyst (CRTA)** dari CyberWarFare Labs. Credential resminya bisa diverifikasi di [halaman credential CyberWarFare Labs](https://labs.cyberwarfare.live/credential/achievement/6b27cd4d1bfbeb7cf08421b4).
-
 CRTA adalah sertifikasi red team praktis. Fokusnya bukan hafalan teori, tetapi kemampuan menjalankan operasi red team di infrastruktur enterprise: recon internal dan eksternal, memahami TTP MITRE ATT&CK, menyerang Active Directory termasuk serangan berbasis Kerberos, menembus jaringan tersegmentasi, serta pivoting dan lateral movement secara stealth di lingkungan multi-OS.
 
 Artikel ini adalah walkthrough strategi dan cara berpikir yang aku pakai untuk lulus. Aku **tidak** membocorkan flag, jawaban, kredensial, alamat target, atau langkah exploit spesifik dari exam. Itu materi ujian, dan membocorkannya merugikan peserta lain sekaligus nilai sertifikasinya.
