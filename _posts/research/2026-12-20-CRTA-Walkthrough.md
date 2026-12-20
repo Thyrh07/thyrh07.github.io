@@ -76,4 +76,8 @@ CRTA menguji hal yang memang dikerjakan red team di dunia nyata: membaca jaringa
 
 Credential: [Certified Red Team Analyst (CRTA) — Radivan Hanief](https://labs.cyberwarfare.live/credential/achievement/6b27cd4d1bfbeb7cf08421b4)
 
+## **<span style='color:#ff5555'>Sertifikat</span>***
+
+[![Sertifikat CRTA Radivan Hanief](https://labs.cyberwarfare.live/credential/certificate/6b27cd4d1bfbeb7cf08421b4)](https://labs.cyberwarfare.live/credential/achievement/6b27cd4d1bfbeb7cf08421b4)
+
 </div>
