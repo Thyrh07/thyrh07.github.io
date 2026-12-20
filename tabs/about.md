@@ -15,7 +15,7 @@ title: About
 <style>
 .whoami-wrap { margin-top: 2rem; }
 .whoami-abbr { font-family: monospace; color: #00ffcc; text-align: center; letter-spacing: .05em; line-height: 2; }
-.whoami-sec { font-family: monospace; color: #ff5555; margin: 2.2rem 0 .4rem; }
+.whoami-sec { font-family: monospace; color: #00ffcc; margin: 2.2rem 0 .4rem; }
 .whoami-sec small { color: #888; }
 .whoami-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .8rem; margin-top: .8rem; }
 .whoami-card { border: 1px solid #333; border-radius: 8px; padding: .9rem 1rem; background: rgba(255,255,255,.03); }
@@ -103,12 +103,8 @@ title: About
 <span>Web Application Security</span>
 <span>Threat Intelligence</span>
 <span>Incident Response</span>
+<span>Vulnerability Assessment</span>
 </div>
 
-<h2 class="whoami-sec">// CONTACT</h2>
-<p class="whoami-contact">
-<a href="https://www.linkedin.com/in/radivan-hanief-b57740181/">LinkedIn</a><br>
-<a href="https://github.com/Thyrh07">GitHub</a>
-</p>
 
 </div>
