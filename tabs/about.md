@@ -29,7 +29,7 @@ title: About
 
 <div class="whoami-wrap">
 
-<p class="whoami-abbr">CRTA | CWRTA | MCRTA | CRTID | CRTOM | C3SA | CEH | CTIA | CND | CCEP | CHTAP</p>
+<p class="whoami-abbr">CRTA | CWRTA | MCRTA | CRTID | C3SA | BTF | CEH | CTIA | CND | EHE | ECSS | CCEP | CRTOM | CHTAP | PWPA | NSE 1 | NSE 2 | NSE 3 | IBM CFR | IBM CIR | IBM CTI | IBM PTIRF | CNSS | Cybrary APT | Cybrary PTEH | Cybrary WAPT</p>
 
 <h2 class="whoami-sec">// CERTIFICATIONS <small>38 credentials</small></h2>
 
