@@ -1,11 +1,13 @@
 ---
-title: Walkthrough Cara Aku Pass Exam CRTA CyberWarFare Labs
+title: How I Passed the CRTA Exam — CyberWarFare Labs Walkthrough
 author: Thyrh07
 date: 2026-12-20 20:00:00 +0700
 categories: [Research]
 tags: [CRTA, CyberWarFare Labs, Red Team, Active Directory, Certification]
 excerpt: "Pengalaman dan strategi aku lulus Certified Red Team Analyst (CRTA) dari CyberWarFare Labs pada 20 Desember 2026, tanpa membocorkan flag atau jawaban exam."
 ---
+
+<div style="text-align: justify;" markdown="1">
 
 >   **You are solely responsible for any actions or activities related to the material on this website. Some of the content here may be harmful or dangerous if misused. If you do not fully understand any material on this site, please leave. Before accessing or using these materials in any way, review the laws that apply in your province or country. All materials are provided for educational and research purposes only.**
 
@@ -73,3 +75,5 @@ Berdasarkan credential resminya, pemegang CRTA dinilai mampu:
 CRTA menguji hal yang memang dikerjakan red team di dunia nyata: membaca jaringan enterprise sebagai rantai kepercayaan, menemukan mata rantai terlemahnya, lalu bergerak sampai objective tanpa berisik. Buatku, lulus exam ini adalah validasi bahwa metodologi yang aku pakai di pekerjaan sehari-hari memang bekerja di lingkungan yang fully patched dan tersegmentasi.
 
 Credential: [Certified Red Team Analyst (CRTA) — Radivan Hanief](https://labs.cyberwarfare.live/credential/achievement/6b27cd4d1bfbeb7cf08421b4)
+
+</div>
