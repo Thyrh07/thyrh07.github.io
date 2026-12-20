@@ -104,6 +104,8 @@ title: About
 <span>Threat Intelligence</span>
 <span>Incident Response</span>
 <span>Vulnerability Assessment</span>
+<span>Cloud Red Team</span>
+<span>Red Team Infrastructure</span>
 </div>
 
 
