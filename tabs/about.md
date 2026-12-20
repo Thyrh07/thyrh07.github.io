@@ -31,8 +31,6 @@ title: About
 
 <p class="whoami-abbr">CRTA | CWRTA | MCRTA | CRTID | C3SA | BTF | CEH | CTIA | CND | EHE | ECSS | CCEP | CRTOM | CHTAP | PWPA | NSE 1 | NSE 2 | NSE 3 | IBM CFR | IBM CIR | IBM CTI | IBM PTIRF | CNSS | Cybrary APT | Cybrary PTEH | Cybrary WAPT</p>
 
-<h2 class="whoami-sec">// CERTIFICATIONS <small>38 credentials</small></h2>
-
 <h3 class="whoami-sec">// RED TEAM</h3>
 <div class="whoami-grid">
 <div class="whoami-card"><b>CRTA</b><span>Certified Red Team Analyst</span><i>CyberWarFare Labs</i></div>
@@ -41,6 +39,9 @@ title: About
 <div class="whoami-card"><b>CRTID</b><span>Certified Red Team Infra Dev</span><i>CyberWarFare Labs</i></div>
 <div class="whoami-card"><b>CRTOM</b><span>Certified Red Team Operations Management</span><i>Red Team Leaders</i></div>
 <div class="whoami-card"><b>C3SA</b><span>Certified Cyber Security Analyst</span><i>CyberWarFare Labs</i></div>
+<div class="whoami-card"><b>CEH</b><span>Certified Ethical Hacker</span><i>EC-Council</i></div>
+<div class="whoami-card"><b>EHE</b><span>Ethical Hacking Essentials</span><i>EC-Council</i></div>
+<div class="whoami-card"><b>ECSS</b><span>Certified Security Specialist</span><i>EC-Council</i></div>
 </div>
 
 <h3 class="whoami-sec">// BLUE TEAM &amp; DEFENSE</h3>
@@ -61,13 +62,6 @@ title: About
 <div class="whoami-card"><b>046.12.7</b><span>Kaspersky Next EDR Foundations</span><i>Kaspersky</i></div>
 <div class="whoami-card"><b>044.2.4</b><span>Kaspersky Container Security</span><i>Kaspersky</i></div>
 <div class="whoami-card"><b>044.2</b><span>Kaspersky Container Security</span><i>Kaspersky</i></div>
-</div>
-
-<h3 class="whoami-sec">// EC-COUNCIL</h3>
-<div class="whoami-grid">
-<div class="whoami-card"><b>CEH</b><span>Certified Ethical Hacker</span><i>EC-Council</i></div>
-<div class="whoami-card"><b>EHE</b><span>Ethical Hacking Essentials</span><i>EC-Council</i></div>
-<div class="whoami-card"><b>ECSS</b><span>Certified Security Specialist</span><i>EC-Council</i></div>
 </div>
 
 <h3 class="whoami-sec">// HACK THE BOX</h3>
