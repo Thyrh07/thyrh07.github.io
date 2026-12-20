@@ -17,33 +17,33 @@
   --body-bg: var(--main-wrapper-bg);
   --topbar-wrapper-bg: #1e1e2e; /* Dracula: #282a36 */
   --search-wrapper-bg: #181825; /* Dracula: #282a36 */
-  --search-icon-color: #89b4fa; /* Dracula: #50fa7b */
-  --input-focus-border-color: #89b4fa; /* Dracula: #50fa7b */
+  --search-icon-color: #00ffcc; /* Dracula: #50fa7b */
+  --input-focus-border-color: #00ffcc; /* Dracula: #50fa7b */
   --mask-bg: #1e1e2e; /* Dracula: #282a36 */
   --footer-bg-color: var(--main-wrapper-bg);
 
   /* common color */
   --text-color: #cdd6f4; /* Dracula: #f8f8f2 */
   --text-muted-color: #a6adc8; /* Dracula: #f8f8f2 */
-  --link-color: #89b4fa; /* Dracula: #bd93f9 */
-  --link-underline-color: #89b4fa; /* Dracula: #bd93f9 */
+  --link-color: #00ffcc; /* Dracula: #bd93f9 */
+  --link-underline-color: #00ffcc; /* Dracula: #bd93f9 */
   --main-border-color: #45475a; /* Dracula: #6272a4 */
   --button-bg: #313244; /* Dracula: #44475a */
-  --blockquote-border-color: #89b4fa; /* Dracula: #ff79c6 */
-  --blockquote-text-color: #a6e3a1; /* Dracula: #50fa7b */
+  --blockquote-border-color: #00ffcc; /* Dracula: #ff79c6 */
+  --blockquote-text-color: #00ffcc; /* Dracula: #50fa7b */
 
-  --btn-border-color: #89b4fa; /* Dracula: #ff79c6 */
+  --btn-border-color: #00ffcc; /* Dracula: #ff79c6 */
   --btn-backtotop-color: var(--text-color);
   --btn-backtotop-border-color: var(--btn-border-color);
   --btn-box-shadow: var(--main-wrapper-bg);
 
   --card-header-bg: #1e1e2e; /* Dracula: #282a36 */
-  --label-color: #89b4fa; /* Dracula: #bd93f9 */
+  --label-color: #00ffcc; /* Dracula: #bd93f9 */
 
   /* Sidebar */
   --nav-cursor-color: #f9e2af; /* Dracula: #f1fa8c */
   --sidebar-bg: radial-gradient(ellipse, #313244 0%, #1e1e2e 100%); /* Dracula: radial-gradient(ellipse, #44475a 0%, #282a36 100%) */
-  --sidebar-wrapper-bg: #89b4fa; /* Dracula: #ff79c6 */
+  --sidebar-wrapper-bg: #00ffcc; /* Dracula: #ff79c6 */
 
   /* Top Bar */
   --topbar-text-color: var(--text-color);
@@ -52,16 +52,16 @@
   --post-list-text-color: #7f849c; /* Dracula: #6272a4 */
   --btn-patinator-text-color: var(--text-color);
   --btn-paginator-hover-color: #74c7ec; /* Dracula: #8be9fd */
-  --btn-active-bg: rgba(137, 180, 250, 0.2); /* Dracula: rgba(28, 52, 94, 1) */
+  --btn-active-bg: rgba(0, 255, 204, 0.2); /* Dracula: rgba(28, 52, 94, 1) */
   --btn-active-border-color: #f38ba8; /* Dracula: #ff5555 */
   --btn-text-color: var(--text-color);
   --btn-paginator-border-color: var(--btn-border-color);
   --btn-paginator-shadow: var(--main-wrapper-bg);
 
   /* Posts */
-  --toc-highlight: #89b4fa; /* Dracula: #ff79c6 */
+  --toc-highlight: #00ffcc; /* Dracula: #ff79c6 */
   --tag-bg: #313244; /* Dracula: #f8f8f2 */
-  --tag-hover: #89b4fa; /* Dracula: #50fa7b */
+  --tag-hover: #00ffcc; /* Dracula: #50fa7b */
   --tb-odd-bg: #313244; /* odd rows of the posts' table */ /* Dracula: #44475a */
   --tb-even-bg: #181825; /* even rows of the posts' table */ /* Dracula: #383a4a */
   --tb-border-color: #45475a; /* Dracula: #6272a4 */
